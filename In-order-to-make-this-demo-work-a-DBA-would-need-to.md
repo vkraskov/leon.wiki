@@ -13,6 +13,6 @@ In order to make this demo work a DBA would need to:
                - test ssh access from "controller" host to remote hosts w/o passdword (e.g. "ssh linux@zh_ship_ora1 -p 22") 
 5/ configure oracle-related  parameters in  vars/default.yml configuration file (example provided in my repo) 
    (in order to set sid, listener port, db charset, db files location & etc) 
-6/ checkout the demo video & ask any questions if something not clear ( vkraskov@gmail.com ) 
+6/ checkout the demo video & ask any questions if something not clear 
 7/ finally - run "bash deploy_ora19c", which will deploy oracle binaries on to the remote servers and create databases on them 
 ```
